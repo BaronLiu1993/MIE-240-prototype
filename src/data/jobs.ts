@@ -1,0 +1,320 @@
+export type MatchLevel = "best" | "partial" | "low";
+
+export interface Job {
+  id: number;
+  title: string;
+  company: string;
+  department: string;
+  location: string;
+  tags: string[];
+  postedAgo: string;
+  salary: string;
+  matchLevel: MatchLevel;
+  positionType: string;
+  campus: string;
+  description: string;
+  requirements: string[];
+  startDate: string;
+  applicationDeadline: string;
+  contactEmail: string;
+}
+
+export const JOBS: Job[] = [
+  {
+    id: 1,
+    title: "Athletic Dept. Research Assistant",
+    company: "University of Toronto",
+    department: "Faculty of Kinesiology",
+    location: "On Campus",
+    tags: ["Research", "On Campus", "Full-Time", "15-20 hrs/wk"],
+    postedAgo: "2 days ago",
+    salary: "$22/hr",
+    matchLevel: "best",
+    positionType: "Full-Time",
+    campus: "On Campus",
+    description:
+      "Assist faculty members in the Department of Kinesiology with ongoing research projects related to athletic performance and injury prevention. You will collect and analyze data, prepare literature reviews, and contribute to publications.",
+    requirements: [
+      "Currently enrolled in Kinesiology or related program",
+      "Experience with statistical software (SPSS, R)",
+      "Strong written communication skills",
+      "Available 15-20 hours per week",
+    ],
+    startDate: "May 2026",
+    applicationDeadline: "April 15, 2026",
+    contactEmail: "kinresearch@utoronto.ca",
+  },
+  {
+    id: 2,
+    title: "UX Design Intern \u2013 Athlete App",
+    company: "MLSE Digital Labs",
+    department: "Creative Services",
+    location: "On Campus",
+    tags: ["On Campus", "Part-Time", "Design", "Flexible Hours"],
+    postedAgo: "3 days ago",
+    salary: "$25/hr",
+    matchLevel: "best",
+    positionType: "Part-Time",
+    campus: "On Campus",
+    description:
+      "Join the MLSE Digital Labs team to help design and prototype mobile experiences for a new athlete-focused app. You will work closely with product managers and developers to create user-centered designs.",
+    requirements: [
+      "Portfolio demonstrating UX/UI design skills",
+      "Proficiency in Figma or Sketch",
+      "Understanding of mobile design patterns",
+      "Interest in sports technology",
+    ],
+    startDate: "June 2026",
+    applicationDeadline: "April 20, 2026",
+    contactEmail: "careers@mlsedigital.com",
+  },
+  {
+    id: 3,
+    title: "Sports Media Co-op",
+    company: "Sportsnet",
+    department: "Media Production",
+    location: "Toronto, ON",
+    tags: ["Remote", "Contract", "Media", "35-40 hrs/wk"],
+    postedAgo: "5 days ago",
+    salary: "$20/hr",
+    matchLevel: "partial",
+    positionType: "Contract",
+    campus: "Off Campus",
+    description:
+      "Contribute to Sportsnet's digital content team by producing articles, social media posts, and video scripts covering Canadian sports. Ideal for student-athletes who understand the sports landscape.",
+    requirements: [
+      "Strong writing and storytelling skills",
+      "Familiarity with social media platforms",
+      "Knowledge of Canadian sports leagues",
+      "Able to work flexible hours including evenings",
+    ],
+    startDate: "May 2026",
+    applicationDeadline: "April 10, 2026",
+    contactEmail: "internships@sportsnet.ca",
+  },
+  {
+    id: 4,
+    title: "Strength & Conditioning Intern",
+    company: "Maple Leafs Sports",
+    department: "Performance",
+    location: "Bay Street",
+    tags: ["Summer", "Off Campus", "Fitness", "Full-Time"],
+    postedAgo: "1 week ago",
+    salary: "$18/hr",
+    matchLevel: "partial",
+    positionType: "Summer",
+    campus: "Off Campus",
+    description:
+      "Work alongside strength and conditioning coaches to support training programs for professional athletes. Responsibilities include session setup, athlete monitoring, and data logging.",
+    requirements: [
+      "Enrolled in Kinesiology, Exercise Science, or related field",
+      "CSCS certification preferred",
+      "Experience in a training environment",
+      "Available full-time for summer term",
+    ],
+    startDate: "May 2026",
+    applicationDeadline: "April 5, 2026",
+    contactEmail: "performance@mapleleafs.com",
+  },
+  {
+    id: 5,
+    title: "Data Analytics Intern \u2013 Sports Performance",
+    company: "Toronto Raptors",
+    department: "Basketball Operations",
+    location: "Downtown Toronto",
+    tags: ["Full-Time", "Off Campus", "Analytics", "Summer"],
+    postedAgo: "1 week ago",
+    salary: "$24/hr",
+    matchLevel: "best",
+    positionType: "Summer",
+    campus: "Off Campus",
+    description:
+      "Analyze player performance data to support coaching decisions. Build dashboards, run statistical models, and present findings to basketball operations staff.",
+    requirements: [
+      "Strong background in statistics or data science",
+      "Proficiency in Python and SQL",
+      "Experience with data visualization tools",
+      "Passion for basketball",
+    ],
+    startDate: "June 2026",
+    applicationDeadline: "April 18, 2026",
+    contactEmail: "analytics@raptors.com",
+  },
+  {
+    id: 6,
+    title: "Campus Recreation Coordinator",
+    company: "University of Toronto",
+    department: "Student Life",
+    location: "St. George Campus",
+    tags: ["On Campus", "Part-Time", "Recreation", "Flexible Hours"],
+    postedAgo: "3 days ago",
+    salary: "$19/hr",
+    matchLevel: "best",
+    positionType: "Part-Time",
+    campus: "On Campus",
+    description:
+      "Coordinate intramural sports leagues and recreational programs for the campus community. Plan events, manage schedules, and supervise game-day operations.",
+    requirements: [
+      "Event planning experience",
+      "Strong organizational skills",
+      "Current U of T student",
+      "First Aid certification an asset",
+    ],
+    startDate: "April 2026",
+    applicationDeadline: "April 1, 2026",
+    contactEmail: "recreation@utoronto.ca",
+  },
+  {
+    id: 7,
+    title: "Marketing Assistant \u2013 Varsity Athletics",
+    company: "University of Toronto",
+    department: "Athletics & Recreation",
+    location: "On Campus",
+    tags: ["On Campus", "Part-Time", "Marketing", "15-20 hrs/wk"],
+    postedAgo: "4 days ago",
+    salary: "$20/hr",
+    matchLevel: "partial",
+    positionType: "Part-Time",
+    campus: "On Campus",
+    description:
+      "Support the marketing team in promoting varsity athletic events. Create social media content, design promotional materials, and help increase game-day attendance.",
+    requirements: [
+      "Experience with social media management",
+      "Graphic design skills (Canva, Adobe Suite)",
+      "Strong communication skills",
+      "Interest in university athletics",
+    ],
+    startDate: "May 2026",
+    applicationDeadline: "April 12, 2026",
+    contactEmail: "athletics.marketing@utoronto.ca",
+  },
+  {
+    id: 8,
+    title: "Physiotherapy Clinic Assistant",
+    company: "SportMed Toronto",
+    department: "Clinical Operations",
+    location: "Mississauga",
+    tags: ["Part-Time", "Off Campus", "Healthcare", "Flexible Hours"],
+    postedAgo: "6 days ago",
+    salary: "$17/hr",
+    matchLevel: "low",
+    positionType: "Part-Time",
+    campus: "Mississauga",
+    description:
+      "Assist physiotherapists with patient intake, exercise demonstrations, and clinic administration. Great experience for students pursuing careers in sports medicine.",
+    requirements: [
+      "Enrolled in health sciences program",
+      "Strong interpersonal skills",
+      "Ability to lift up to 30 lbs",
+      "CPR certification required",
+    ],
+    startDate: "April 2026",
+    applicationDeadline: "March 30, 2026",
+    contactEmail: "careers@sportmedtoronto.ca",
+  },
+  {
+    id: 9,
+    title: "E-Sports Event Coordinator",
+    company: "U of T E-Sports",
+    department: "Student Organizations",
+    location: "On Campus",
+    tags: ["On Campus", "Contract", "E-Sports", "Flexible Hours"],
+    postedAgo: "2 days ago",
+    salary: "$21/hr",
+    matchLevel: "partial",
+    positionType: "Contract",
+    campus: "On Campus",
+    description:
+      "Organize and run e-sports tournaments and viewing events on campus. Manage partnerships with gaming brands and grow the e-sports community at U of T.",
+    requirements: [
+      "Experience organizing events",
+      "Knowledge of competitive gaming scene",
+      "Strong project management skills",
+      "Available evenings and weekends",
+    ],
+    startDate: "April 2026",
+    applicationDeadline: "April 8, 2026",
+    contactEmail: "esports@utoronto.ca",
+  },
+  {
+    id: 10,
+    title: "Sports Journalism Intern",
+    company: "The Varsity",
+    department: "Sports Desk",
+    location: "On Campus",
+    tags: ["On Campus", "Part-Time", "Writing", "10-15 hrs/wk"],
+    postedAgo: "1 day ago",
+    salary: "Volunteer / Course Credit",
+    matchLevel: "low",
+    positionType: "Part-Time",
+    campus: "On Campus",
+    description:
+      "Cover varsity sports for The Varsity newspaper. Write game recaps, feature stories, and opinion pieces. Build your portfolio with published bylines.",
+    requirements: [
+      "Strong writing skills",
+      "Knowledge of U of T varsity sports",
+      "Ability to meet deadlines",
+      "Photography skills an asset",
+    ],
+    startDate: "April 2026",
+    applicationDeadline: "April 3, 2026",
+    contactEmail: "sports@thevarsity.ca",
+  },
+  {
+    id: 11,
+    title: "Nutrition & Wellness Peer Educator",
+    company: "University of Toronto",
+    department: "Health & Wellness",
+    location: "Scarborough",
+    tags: ["On Campus", "Part-Time", "Health", "Flexible Hours"],
+    postedAgo: "5 days ago",
+    salary: "$18/hr",
+    matchLevel: "low",
+    positionType: "Part-Time",
+    campus: "Scarborough",
+    description:
+      "Deliver workshops and one-on-one sessions on nutrition and wellness for student-athletes at UTSC. Develop educational materials and collaborate with campus health services.",
+    requirements: [
+      "Background in nutrition or health sciences",
+      "Public speaking experience",
+      "Empathy and strong listening skills",
+      "UTSC student preferred",
+    ],
+    startDate: "May 2026",
+    applicationDeadline: "April 14, 2026",
+    contactEmail: "wellness@utsc.utoronto.ca",
+  },
+  {
+    id: 12,
+    title: "Software Developer \u2013 Athlete Portal",
+    company: "Varsity Blues Tech",
+    department: "Engineering",
+    location: "Remote",
+    tags: ["Remote", "Full-Time", "Software", "35-40 hrs/wk"],
+    postedAgo: "1 day ago",
+    salary: "$30/hr",
+    matchLevel: "best",
+    positionType: "Full-Time",
+    campus: "Remote",
+    description:
+      "Build and maintain the internal athlete management portal used by coaches and athletic staff. Work with React, Node.js, and PostgreSQL in an agile team.",
+    requirements: [
+      "Experience with React and TypeScript",
+      "Familiarity with REST APIs",
+      "Understanding of database design",
+      "Ability to work independently",
+    ],
+    startDate: "May 2026",
+    applicationDeadline: "April 22, 2026",
+    contactEmail: "tech@varsityblues.ca",
+  },
+];
+
+export const POSITION_TYPES = ["Full-Time", "Part-Time", "Contract", "Summer"];
+export const LOCATIONS = [
+  "Remote",
+  "On Campus",
+  "Off Campus",
+  "Mississauga",
+  "Scarborough",
+];
